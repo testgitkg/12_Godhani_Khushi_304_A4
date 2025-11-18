@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f0f8ff;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background: #87cefa;
+}
+td, th {
+    padding: 8px;
+    text-align: left;
+}
+a {
+    text-decoration: none;
+    color: blue;
+}
+a:hover {
+    text-decoration: underline;
+}
